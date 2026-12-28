@@ -27,7 +27,7 @@
      	
      	if(window.FileReader){
      		for(i=0; i<this.files.length; i++){
-		 		if(!$.inArray(this.files[i].type, settings['types']) == -1){
+				if($.inArray(this.files[i].type, settings['types']) === -1){
 		 			window.alert("File of not allowed type");	
 		 			return false
 		 		}
